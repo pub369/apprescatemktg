@@ -1,0 +1,165 @@
+[
+  {
+    "message": "Crea una web de restaurante llamada Brasa del Valle con cocina chilena de temporada.",
+    "seconds": 26.68,
+    "response": {
+      "project": {
+        "kind": "restaurante",
+        "title": "Brasa del Valle: Cocina Chilena de Temporada",
+        "subtitle": "Descubre la cocina tradicional chilena en tu mesa.",
+        "accent": "#cadac3",
+        "background": "#f0f8ff",
+        "sections": [
+          {
+            "heading": "Enfoque",
+            "body": "Brasa del Valle es un restaurante que ofrece una experiencia culinaria única, basada en la cocina chilena de temporada."
+          },
+          {
+            "heading": "Cómo explorar la propuesta",
+            "body": "Explorar la propuesta de Brasa del Valle implica un viaje culinario que te llevará a la cocina de Chile."
+          }
+        ],
+        "cta": "Ver la carta"
+      }
+    }
+  },
+  {
+    "message": "Cambia el color principal a #216a52 y añade una sección titulada «Menú de temporada». No cambies nada más.",
+    "seconds": 10.97,
+    "response": {
+      "project": {
+        "kind": "restaurante",
+        "title": "Brasa del Valle: Cocina Chilena de Temporada",
+        "subtitle": "Descubre la cocina tradicional chilena en tu mesa.",
+        "accent": "#216a52",
+        "background": "#f0f8ff",
+        "sections": [
+          {
+            "heading": "Enfoque",
+            "body": "Brasa del Valle es un restaurante que ofrece una experiencia culinaria única, basada en la cocina chilena de temporada."
+          },
+          {
+            "heading": "Cómo explorar la propuesta",
+            "body": "Explorar la propuesta de Brasa del Valle implica un viaje culinario que te llevará a la cocina de Chile."
+          },
+          {
+            "heading": "Menú de temporada",
+            "body": "Nuestro menú de temporada es una experiencia culinaria única, combinando la tradición chilena con la frescura de la temporada."
+          }
+        ],
+        "cta": "Ver la carta"
+      }
+    }
+  },
+  {
+    "message": "Crea una web de psicología llamada Espacio Lumbre para orientación emocional de adultos.",
+    "seconds": 22.48,
+    "response": {
+      "project": {
+        "kind": "psicologia",
+        "title": "Espacio Lumbre: Orientación Emocional para Adultos",
+        "subtitle": "Un espacio digital para la salud emocional y desarrollo personal.",
+        "accent": "#adecad",
+        "background": "#007bff",
+        "sections": [
+          {
+            "heading": "Enfoque",
+            "body": "Espacio Lumbre es un proyecto diseñado para proporcionar a los adultos una plataforma de orientación emocional."
+          },
+          {
+            "heading": "Cómo explorar la propuesta",
+            "body": "Para explorar Espacio Lumbre, comienza con un análisis de la necesidad de la población adulta en términos de salud emocional."
+          }
+        ],
+        "cta": "Ver la primera consulta"
+      }
+    }
+  },
+  {
+    "message": "Cambia el color principal a #216a52 y añade una sección titulada «Primera consulta». No cambies nada más.",
+    "seconds": 5.91,
+    "response": {
+      "project": {
+        "kind": "psicologia",
+        "title": "Espacio Lumbre: Orientación Emocional para Adultos",
+        "subtitle": "Un espacio digital para la salud emocional y desarrollo personal.",
+        "accent": "#216a52",
+        "background": "#007bff",
+        "sections": [
+          {
+            "heading": "Enfoque",
+            "body": "Espacio Lumbre es un proyecto diseñado para proporcionar a los adultos una plataforma de orientación emocional."
+          },
+          {
+            "heading": "Cómo explorar la propuesta",
+            "body": "Para explorar Espacio Lumbre, comienza con un análisis de la necesidad de la población adulta en términos de salud emocional."
+          },
+          {
+            "heading": "Primera consulta",
+            "body": "Introducción a la plataforma y cómo comenzar a explorar la propuesta."
+          }
+        ],
+        "cta": "Ver la primera consulta"
+      }
+    }
+  },
+  {
+    "message": "Crea un portafolio fotográfico llamado Luz Austral con fotografías de paisajes patagónicos.",
+    "seconds": 22.76,
+    "response": {
+      "project": {
+        "kind": "portafolio",
+        "title": "Luz Austral",
+        "subtitle": "Fotografías de paisajes patagónicos",
+        "accent": "#0000ff",
+        "background": "#000000",
+        "sections": [
+          {
+            "heading": "Enfoque",
+            "body": "Crea un portafolio fotográfico llamado Luz Austral con fotografías de paisajes patagónicos."
+          },
+          {
+            "heading": "Cómo explorar la propuesta",
+            "body": "Explora la propuesta de Luz Austral de la siguiente manera: primero, selecciona una ubicación en la Patagonia que te inspire."
+          }
+        ],
+        "cta": "Explorar la galería"
+      }
+    }
+  },
+  {
+    "message": "Cambia el color principal a #216a52 y añade una sección titulada «Cuaderno de viaje». No cambies nada más.",
+    "seconds": 6.42,
+    "response": {
+      "project": {
+        "kind": "portafolio",
+        "title": "Luz Austral",
+        "subtitle": "Fotografías de paisajes patagónicos",
+        "accent": "#216a52",
+        "background": "#000000",
+        "sections": [
+          {
+            "heading": "Enfoque",
+            "body": "Crea un portafolio fotográfico llamado Luz Austral con fotografías de paisajes patagónicos."
+          },
+          {
+            "heading": "Cómo explorar la propuesta",
+            "body": "Explora la propuesta de Luz Austral de la siguiente manera: primero, selecciona una ubicación en la Patagonia que te inspire."
+          },
+          {
+            "heading": "Cuaderno de viaje",
+            "body": "A continuación, puedes encontrar notas de viaje y reflexiones sobre los paisajes patagónicos."
+          }
+        ],
+        "cta": "Explorar la galería"
+      }
+    }
+  },
+  {
+    "message": "Quiero una web.",
+    "seconds": 1.89,
+    "response": {
+      "question": "¿Qué tipo de sitio web te gustaría crear?"
+    }
+  }
+]

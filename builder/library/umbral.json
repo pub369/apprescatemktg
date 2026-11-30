@@ -1,0 +1,7 @@
+{
+  "source": "AppRescates Factory, Umbral · Espacio de psicología 1.0.0, factory/products/psicologia/index.html, commit 9132bc4ca4c20f41538f4ed2618fafa98092a58f",
+  "license": "MIT; copyright (c) 2026 AppRescates. See LICENSE.",
+  "paper": "#faf7ef", "forest": "#254f43", "clay": "#9a4f35", "sand": "#efe9db",
+  "display": "Georgia,'Times New Roman',serif", "body": "'Segoe UI',Arial,sans-serif",
+  "width": "min(1240px,90%)", "arch": "M2 35V17a13 13 0 0 1 26 0v18M8 35V17a7 7 0 0 1 14 0v18M14 35V17a1 1 0 0 1 2 0v18"
+}

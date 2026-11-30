@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Crea con IA — APPRESCATESMKTG</title>
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="./builder.css"><script defer src="./app.js"></script></head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="url(#g1)"/>
+          <path d="M8 22L16 10L24 22" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00c9ff"/>
+              <stop offset="1" stop-color="#4ade80"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span>APPRESCATESMKTG</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#ofrecemos">Ofrecemos</a>
+        <a href="/#galeria">Trabajos</a>
+        <a href="/#plantillas">Plantillas</a>
+        <a href="/#agentes">Agentes</a>
+        <a class="active" href="/crea-con-ia/" aria-current="page">Crea con IA</a>
+        <a href="/#solicitar" class="nav-cta">Hablemos</a>
+      </div>
+    </div>
+  </nav>
+<main class="studio">
+  <header class="studio-head"><div><span class="section-kicker">Taller web</span><h1 class="section-title">Crea con IA</h1><p>Describe tu sitio, revisa el resultado y pide cambios en la conversación.</p></div>
+    <div class="tools"><button type="button" id="reset" class="btn-sm btn-sm-outline" disabled>Nuevo proyecto</button><button type="button" id="export" class="btn-sm btn-sm-outline" disabled>Descargar ZIP</button></div></header>
+  <div class="notice"><span role="status" id="status">Conectando con el taller…</span> <button id="retry" class="btn-sm btn-sm-outline" hidden>Reintentar conexión</button></div>
+  <div class="workspace">
+    <section class="panel chat"><header class="panel-head"><h2>Conversación</h2></header>
+      <div id="history" role="log" aria-label="Mensajes" tabindex="0"></div>
+      <form id="compose"><label for="message">Tu mensaje</label><textarea id="message" rows="3" maxlength="2000" placeholder="Por ejemplo: crea una web para mi cafetería con una carta y un botón de contacto." required disabled></textarea><div class="send-row"><small>Hasta 2.000 caracteres</small><button id="send" class="btn-sm btn-sm-primary" disabled>Enviar</button></div></form>
+    </section>
+    <section class="panel output"><header class="panel-head"><h2 id="project">Tu proyecto</h2><div class="tools" aria-label="Contenido del proyecto"><button id="view" aria-pressed="true" class="mode">Vista previa</button><button id="code" aria-pressed="false" class="mode">Archivos</button></div></header>
+      <div id="preview-area"><div class="stage-tools"><div class="tools" aria-label="Ancho de la vista previa"><button class="mode" id="desktop" aria-pressed="true">Escritorio</button><button class="mode" id="mobile" aria-pressed="false">Móvil</button></div></div><div class="stage"><p id="placeholder">Tu sitio aparecerá aquí cuando se genere la primera versión.</p><iframe id="frame" sandbox="" referrerpolicy="no-referrer" title="Vista previa del sitio generado" hidden></iframe></div></div>
+      <div id="files-area" hidden><label for="files">Archivo del proyecto</label><select id="files"></select><pre tabindex="0" aria-label="Código fuente"><code id="source"></code></pre></div>
+    </section>
+  </div>
+</main></body></html>

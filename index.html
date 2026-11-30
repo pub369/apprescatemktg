@@ -338,6 +338,13 @@
       lastScroll = current;
     });
 
+    // Local development only: leave the public navigation unchanged.
+    if (['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname)) {
+      const builderLink = document.createElement('a');
+      builderLink.href = '/crea-con-ia/'; builderLink.textContent = 'Crea con IA';
+      document.querySelector('.nav-links .nav-cta').before(builderLink);
+    }
+
     // Active nav link on scroll
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
