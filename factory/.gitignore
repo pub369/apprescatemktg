@@ -1,0 +1,5 @@
+/dist/
+/.build-*/
+/.test-*/
+__pycache__/
+*.py[cod]

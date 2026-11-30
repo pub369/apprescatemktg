@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "id": "psicologia",
+      "type": "standalone-html",
+      "version": "1.0.0",
+      "title": "Umbral · Espacio de psicología",
+      "description": "Plantilla web editable para presentar una consulta ficticia. Incluye un recorrido por la primera sesión y funciona sin internet.",
+      "files": ["index.html", "README.md", "LICENSE"]
+    }
+  ]
+}
