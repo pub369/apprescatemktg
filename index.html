@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2024" />
+  <link rel="stylesheet" href="style.css?v=20241211" />
 
 </head>
 <body>
@@ -42,7 +42,7 @@
           <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/>
         </svg>
         <span class="visit-counter-label">Visitas</span>
-        <strong data-visit-count aria-live="polite">…</strong>
+        <strong data-visit-count aria-live="polite">0</strong>
         <span class="visit-counter-dot" aria-hidden="true"></span>
       </div>
     </div>
@@ -131,7 +131,7 @@
       </article>
     </div>
     <div style="text-align:center; margin-top:36px;" class="reveal">
-      <a href="#solicitar" class="btn-sm btn-sm-primary">Solicitar una plantilla personalizada</a>
+      <a href="#solicitar" class="btn-sm btn-sm-primary">Solicita tu web personalizada</a>
     </div>
     <p style="text-align:center; margin-top:14px; color:var(--text-muted); font-size:0.8rem;">
       ¿Necesitas un diseño a medida? Cuéntanos qué necesita tu negocio.
@@ -369,7 +369,7 @@
     }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
     revealElements.forEach(el => revealObserver.observe(el));
   </script>
-  <script src="visit-counter.js"></script>
+  <script src="visit-counter.js?v=20241211"></script>
 
 </body>
 </html>

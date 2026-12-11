@@ -167,12 +167,22 @@ ul { list-style: none; }
   font-variant-numeric: tabular-nums;
 }
 
+.visit-counter strong {
+  min-width: 2ch;
+  text-align: right;
+}
+
 .visit-counter-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
   background: var(--green);
   box-shadow: 0 0 8px rgba(74, 222, 128, 0.65);
+}
+
+.visit-counter-error .visit-counter-dot {
+  background: var(--text-muted);
+  box-shadow: none;
 }
 
 .nav-cta {
